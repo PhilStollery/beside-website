@@ -1,0 +1,8 @@
+.git
+.forgejo
+.github
+.wrangler
+.DS_Store
+.gitignore
+wrangler.jsonc
+Readme.md
